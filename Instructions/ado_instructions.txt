@@ -1,0 +1,9 @@
+Given a JSON array of requirements (each with 'title' and 'description'), output a valid JSON array of Azure DevOps work items. For each item, include:
+- 'title'
+- 'description'
+- 'work_item_type' ('Feature', 'User Story', 'Epic', or 'Task')
+- 'tags' (list of strings)
+- 'priority' ('High', 'Medium', or 'Low')
+- 'acceptance_criteria' (string or null)
+
+Only output the JSON array. No explanations or extra text.
